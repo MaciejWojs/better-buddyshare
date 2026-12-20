@@ -19,7 +19,7 @@
     "@nuxt/ui": "4.13.2",
     "@pinia/colada": "^2.0.3",
     "@pinia/colada-nuxt": "1.2.1",
-    "@pinia/nuxt": "1.0.3",
+    "@pinia/nuxt": "1.0.4",
     "@vueuse/nuxt": "15.1.0",
     "dashjs": "^5.3.0",
     "echarts": "^6.1.0",
