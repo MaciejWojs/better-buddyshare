@@ -12,7 +12,7 @@
         "@nuxt/image": "2.2.1",
         "@nuxt/test-utils": "4.5.0",
         "@nuxt/ui": "4.13.2",
-        "@pinia/colada": "^2.0.2",
+        "@pinia/colada": "^2.0.3",
         "@pinia/colada-nuxt": "1.2.1",
         "@pinia/nuxt": "1.0.3",
         "@vueuse/nuxt": "15.1.0",
@@ -370,7 +370,7 @@
 
     "@parcel/watcher-wasm": ["@parcel/watcher-wasm@2.5.6", "", { "dependencies": { "is-glob": "^4.0.3", "napi-wasm": "^1.1.0", "picomatch": "^4.0.3" } }, "sha512-byAiBZ1t3tXQvc8dMD/eoyE7lTXYorhn+6uVW5AC+JGI1KtJC/LvDche5cfUE+qiefH+Ybq0bUCJU0aB1cSHUA=="],
 
-    "@pinia/colada": ["@pinia/colada@2.0.2", "", { "dependencies": { "nostics": "^1.4.0" }, "peerDependencies": { "pinia": "^2.2.6 || ^3.0.0 || ^4.0.2", "vue": "^3.5.41" } }, "sha512-u8VNY+nxZP5xhtL+fB1Nuy1ehQyRjDpyttlJVG/xXtkLg6hC6yEcJO2vIEx60e23xxGuC0dmchWhxDQ8mOlNbQ=="],
+    "@pinia/colada": ["@pinia/colada@2.0.3", "", { "dependencies": { "nostics": "^1.4.0" }, "peerDependencies": { "pinia": "^2.2.6 || ^3.0.0 || ^4.0.2", "vue": "^3.5.41" } }, "sha512-y2HlApd+LmRU3P3h+JE+cYOHQSWpm9zVSFD/xO6XkisI1GxH/UR/I34Jqp/hZgDslNQci3fftpFrQ0vWFrhPtQ=="],
 
     "@pinia/colada-nuxt": ["@pinia/colada-nuxt@1.2.1", "", { "dependencies": { "@nuxt/kit": "^4.6.2" }, "peerDependencies": { "@pinia/colada": ">=1.4.9", "@pinia/colada-devtools": "^2.1.0" }, "optionalPeers": ["@pinia/colada-devtools"] }, "sha512-5KLb1HSbVIG+kpr5VdYzudOQPvTkFYX79hDOGzVjDk3JaKX9RyJ4E/PK3oO14R+brcHtWuINjqVyn0pQaSMU1Q=="],
 
